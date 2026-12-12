@@ -1,0 +1,14 @@
+{
+  "max_plan_reviews": 5,
+  "max_code_reviews": 6,
+  "review_provider": "codex",
+  "review_model": "gpt-6.3-astra",
+  "review_effort": "high",
+  "protected_branches": [
+    "main",
+    "master",
+    "develop",
+    "staging"
+  ],
+  "timeout_seconds": 1800
+}
